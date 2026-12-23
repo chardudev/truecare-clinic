@@ -130,14 +130,10 @@
   /* map + links */
   .infobar a{color:inherit}
   .infobar a:hover{color:var(--purple);text-decoration:underline}
-  .map-row{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin:4px 0 34px}
-  .map-embed{width:100%;height:300px;border:0;border-radius:14px;display:block;background:#26374e}
-  .map-card{display:flex;align-items:center;gap:18px;background:#26374e;border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:22px 26px;transition:.2s}
-  .map-card:hover{background:#2c4057;transform:translateY(-2px)}
-  .map-card .pin{font-size:30px;line-height:1}
-  .map-card .mt{display:flex;flex-direction:column;gap:3px}
-  .map-card .mt b{color:#fff;font-size:16px;font-weight:600}
-  .map-card .mt span{color:var(--purple-light);font-size:14px}
+  .map-row{display:flex;flex-direction:column;align-items:flex-end;gap:12px;margin:4px 0 34px}
+  .map-embed{width:100%;height:340px;border:0;border-radius:14px;display:block;background:#26374e}
+  .map-btn{display:inline-block;background:var(--purple);color:#fff;padding:10px 22px;border-radius:30px;font-size:14px;font-weight:600;letter-spacing:.5px;transition:.2s}
+  .map-btn:hover{background:#5579ad;color:#fff;transform:translateY(-1px)}
   footer p a:hover{color:#fff;text-decoration:underline}
 
   @media(max-width:860px){
@@ -152,7 +148,6 @@
     .gallery-grid{grid-template-columns:1fr 1fr}
     .gallery-grid img{height:180px}
     .foot-grid{grid-template-columns:1fr;gap:28px}
-    .map-row{grid-template-columns:1fr;gap:12px}
     .map-embed{height:240px}
     .btn.outline{margin-left:0;margin-top:12px}
   }
