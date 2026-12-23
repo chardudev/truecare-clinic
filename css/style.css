@@ -47,7 +47,6 @@
     padding-bottom:4px;border-bottom:2px solid transparent;transition:.2s;
   }
   nav a:hover,nav a.active{color:var(--purple);border-color:var(--purple)}
-  .menu-btn{display:none;font-size:26px;background:none;border:none;color:var(--purple);cursor:pointer}
 
   /* hero */
   .hero{
@@ -63,8 +62,6 @@
     text-transform:uppercase;font-size:14px;transition:.25s;
   }
   .btn:hover{background:var(--soft);transform:translateY(-2px)}
-  .btn.outline{background:transparent;border:2px solid #fff;color:#fff;margin-left:12px}
-  .btn.outline:hover{background:#fff;color:var(--purple)}
 
   /* sections */
   section{padding:88px 0}
@@ -119,19 +116,16 @@
 
   /* footer / contact */
   footer{background:#1f2d42;color:#c3cdda;padding:56px 0 28px}
-  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:36px}
+  .foot-grid{display:grid;grid-template-columns:1fr 2fr;gap:40px;align-items:start;margin-bottom:36px}
   footer h4{color:#fff;font-size:18px;margin-bottom:16px;letter-spacing:1px}
   footer p{font-size:15px;margin-bottom:8px}
-  footer .logo-f{font-size:24px;color:#fff;letter-spacing:2px;text-transform:uppercase;margin-bottom:14px}
   footer a:hover{color:#fff}
-  .foot-list a{display:block;padding:5px 0;font-size:15px}
   .copyright{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;text-align:center;font-size:14px;opacity:.7}
 
   /* map + links */
   .infobar a{color:inherit}
   .infobar a:hover{color:var(--purple);text-decoration:underline}
-  .map-row{margin:4px 0 34px}
-  .map-embed{width:100%;height:340px;border:0;border-radius:14px;display:block;background:#26374e}
+  .map-embed{width:100%;height:300px;border:0;border-radius:14px;display:block;background:#26374e}
   footer p a:hover{color:#fff;text-decoration:underline}
 
   @media(max-width:860px){
@@ -139,7 +133,6 @@
     .logo{font-size:20px;letter-spacing:1px}
     nav ul{gap:22px}
     nav a{font-size:13px}
-    .menu-btn{display:none}
     .hero h1{font-size:34px}
     .about-grid{grid-template-columns:1fr;gap:36px}
     .cards{grid-template-columns:1fr}
@@ -147,7 +140,6 @@
     .gallery-grid img{height:180px}
     .foot-grid{grid-template-columns:1fr;gap:28px}
     .map-embed{height:240px}
-    .btn.outline{margin-left:0;margin-top:12px}
   }
 
   @media(max-width:560px){
