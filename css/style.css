@@ -160,6 +160,11 @@
     .cards{gap:14px}
     .card{padding:20px 18px;border-radius:14px}
     .card:hover{transform:none}
+
+    /* why patients choose us: tighter card */
+    .about-card{padding:24px 20px;border-radius:14px}
+    .about-card h4{font-size:19px;margin-bottom:8px}
+    .about-card li{padding:7px 0;font-size:15px}
     .card .ico{width:42px;height:42px;border-radius:10px;font-size:22px;margin-bottom:12px}
     .card h3{font-size:18px;margin-bottom:6px}
     .card p{font-size:14.5px;line-height:1.55}
