@@ -127,6 +127,9 @@
   .infobar a{color:var(--purple);font-weight:600}
   .infobar a:hover{color:var(--purple-dark);text-decoration:underline}
   footer p a{color:var(--purple-light);font-weight:600}
+  .ic{width:1.05em;height:1.05em;vertical-align:-.17em;margin-right:7px;flex-shrink:0}
+  footer .addr a{display:inline-flex;align-items:flex-start}
+  footer .addr .ic{margin-top:.25em}
   .map-embed{width:100%;height:300px;border:0;border-radius:14px;display:block;background:#26374e}
   footer p a:hover{color:#fff;text-decoration:underline}
 
