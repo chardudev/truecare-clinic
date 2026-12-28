@@ -72,6 +72,8 @@
   .eyebrow{color:var(--purple);font-size:14px;letter-spacing:3px;text-transform:uppercase;font-weight:600}
   .section-head h2{font-size:34px;margin:12px 0 16px}
   .section-head p{color:var(--muted);font-size:17px}
+  .section-head .notice{font-size:16px;margin-top:18px}
+  .notice a{color:var(--purple);font-weight:600;white-space:nowrap}
   .divider{width:60px;height:3px;background:var(--purple);margin:14px auto 0;border-radius:3px}
 
   /* about */
